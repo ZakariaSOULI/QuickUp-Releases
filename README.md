@@ -20,23 +20,21 @@ Get the latest `QuickUp.exe` from the **[Releases](../../releases/latest)** page
 - If the provider blocks `get.php` (HTTP 884 / empty body), it builds the playlist from the **Xtream API** automatically
 - **Full playlist** - writes `<name>_live.m3u` and `<name>_vod.m3u`
 - **VOD only** / **LIVE only** buttons
-- **Series** toggle - adds series episodes to the VOD file
-- **Pick favorites** - category-based picker for Live and Movies; exports only the ticked items
-- Per-section entry cap
-- **Upload now** - uploads directly to SS IPTV with the connection code,
-  using a hidden headless Chrome/Brave/Edge (no website window)
+- **Series** toggle - adds series episodes (capped at 500 series per run)
+- **Pick favorites** - category-based picker for Live and Movies
+- **Live progress bar** during fetch and upload
+- **Upload Live / Upload VOD / Upload Picks** - each uploads to the right SS IPTV section
+  (live -> My playlist, VOD/picks -> My Videos) via a hidden headless browser
 - **Open page** - manual fallback
 
 ## SS IPTV quick start
 
 1. TV -> SS IPTV -> Settings -> General -> **Get code**
 2. Type the code in QuickUp
-3. Click **Upload now**
-   - Live file -> **My playlist**
-   - VOD file -> **My Videos**
+3. Click **Upload Live**, **Upload VOD** or **Upload Picks**
 
-Optional: click **Pick favorites...**, choose a category, tick channels/movies, save,
-then **Upload now** to push only those picks.
+Optional: click **Pick favorites...**, choose a category, tick channels/movies,
+save, then **Upload Picks**.
 
 No website opens during upload. If it is blocked, use **Open page** and upload
 manually: ADD DEVICE -> Choose file -> Save.
