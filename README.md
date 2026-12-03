@@ -21,6 +21,7 @@ Get the latest `QuickUp.exe` from the **[Releases](../../releases/latest)** page
 - **Full playlist** - writes `<name>_live.m3u` and `<name>_vod.m3u`
 - **VOD only** / **LIVE only** buttons
 - **Series** toggle - adds series episodes to the VOD file
+- **Pick favorites** - category-based picker for Live and Movies; exports only the ticked items
 - Per-section entry cap
 - **Upload now** - uploads directly to SS IPTV with the connection code,
   using a hidden headless Chrome/Brave/Edge (no website window)
@@ -33,6 +34,9 @@ Get the latest `QuickUp.exe` from the **[Releases](../../releases/latest)** page
 3. Click **Upload now**
    - Live file -> **My playlist**
    - VOD file -> **My Videos**
+
+Optional: click **Pick favorites...**, choose a category, tick channels/movies, save,
+then **Upload now** to push only those picks.
 
 No website opens during upload. If it is blocked, use **Open page** and upload
 manually: ADD DEVICE -> Choose file -> Save.
