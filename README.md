@@ -18,8 +18,9 @@ Get the latest `QuickUp.exe` from the **[Releases](../../releases/latest)** page
 
 - Accepts `get.php`, `player_api.php`, or any direct `.m3u` / `.m3u8` link
 - If the provider blocks `get.php` (HTTP 884 / empty body), it builds the playlist from the **Xtream API** automatically
-- **Split: Live + VOD** - writes `<name>_live.m3u` and `<name>_vod.m3u`
-- **LIVE only** / **VOD only** buttons
+- **Full playlist** - writes `<name>_live.m3u` and `<name>_vod.m3u`
+- **VOD only** / **LIVE only** buttons
+- **Series** toggle - adds series episodes to the VOD file
 - Per-section entry cap
 - **Upload now** - uploads directly to SS IPTV with the connection code,
   using a hidden headless Chrome/Brave/Edge (no website window)
