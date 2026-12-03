@@ -1,4 +1,4 @@
-# QuickUp - SS IPTV Uploader + Link to M3U
+﻿# QuickUp - SS IPTV Uploader + Link to M3U
 
 **Created by Zakaria SOULI**  
 Copyright (c) 2026 Zakaria SOULI. All rights reserved.
@@ -21,7 +21,7 @@ Get the latest `QuickUp.exe` from the **[Releases](../../releases/latest)** page
 - **Full playlist** - writes `<name>_live.m3u` and `<name>_vod.m3u`
 - **VOD only** / **LIVE only** buttons
 - **Series** toggle - adds series episodes (capped at 500 series per run)
-- **Pick favorites** - category-based picker for Live and Movies
+- **Pick favorites** - category-based picker for Live, Movies and Series (episodes auto-included)
 - **Live progress bar** during fetch and upload
 - **Upload Live / Upload VOD / Upload Picks** - each uploads to the right SS IPTV section
   (live -> My playlist, VOD/picks -> My Videos) via a hidden headless browser
@@ -51,3 +51,4 @@ removal of credits without prior written permission.
 
 *SS IPTV and Xtream Codes are trademarks of their respective owners. This
 project is not affiliated with or endorsed by them.*
+
